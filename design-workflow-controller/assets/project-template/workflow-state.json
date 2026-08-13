@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.2",
+  "project": {
+    "id": "{{PROJECT_ID}}",
+    "name": "{{PROJECT_NAME}}",
+    "owner": "{{OWNER}}",
+    "created_at": "{{CREATED_AT}}",
+    "updated_at": "{{CREATED_AT}}",
+    "active_baseline_version": "B000",
+    "controller_thread_id": {{CONTROLLER_THREAD_ID_JSON}},
+    "intake": {
+      "mode": "{{INTAKE_MODE}}",
+      "status": "{{INTAKE_STATUS}}",
+      "thread_id": {{INTAKE_THREAD_ID_JSON}},
+      "handoff_path": {{INTAKE_HANDOFF_PATH_JSON}},
+      "approval_id": null
+    }
+  },
+  "tasks": [],
+  "approvals": [],
+  "returns": [],
+  "deliverables": [],
+  "baseline_entries": [],
+  "status_ledger": [],
+  "closure": {
+    "task_close": [],
+    "stage_close": [],
+    "project_neat": []
+  }
+}

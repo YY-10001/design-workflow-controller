@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计生产总控台"
+  short_description: "管理重资料勘察、可见专项、审批基线与设计生产任务图"
+  default_prompt: "请使用 $design-workflow-controller 管理这个设计项目。"
